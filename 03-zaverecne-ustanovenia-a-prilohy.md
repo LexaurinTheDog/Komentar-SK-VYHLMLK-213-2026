@@ -50,7 +50,9 @@ Príklad: Výrobca balí v marci 2027 tvaroh do obalov potlačených podľa vyhl
 
 > Zrušuje sa vyhláška Ministerstva pôdohospodárstva a rozvoja vidieka Slovenskej republiky č. 343/2016 Z. z. o niektorých výrobkoch z mlieka.
 
-**Účel.** Ustanovenie § 15 zrušuje vyhlášku Ministerstva pôdohospodárstva a rozvoja vidieka Slovenskej republiky č. 343/2016 Z. z. o niektorých výrobkoch z mlieka, ktorú nahrádza komentovaná vyhláška. Zrušenie nastáva dňom účinnosti vyhlášky (§ 16), teda 1. septembra 2026. Pre obaly spĺňajúce požiadavky zrušenej vyhlášky platí prechodné pravidlo § 13 ods. 2.
+**Účel.** Ustanovenie § 15 zrušuje vyhlášku Ministerstva pôdohospodárstva a rozvoja vidieka Slovenskej republiky č. 343/2016 Z. z. o niektorých výrobkoch z mlieka, ktorú komentovaná vyhláška nahrádza v celom rozsahu jej predmetu. Zrušenie nastáva dňom účinnosti vyhlášky (§ 16), teda 1. septembra 2026; od tohto dňa sa požiadavky na zloženie a označovanie mliečnych výrobkov posudzujú výlučne podľa novej vyhlášky.
+
+**Vzťah k prechodným ustanoveniam.** Zrušená vyhláška sa naďalej uplatní len nepriamo, ako referenčný predpis v § 13 ods. 2: obaly spĺňajúce požiadavky na označovanie podľa nej možno použiť na balenie do 31. augusta 2027. Výrobky vyrobené a označené do 31. augusta 2026 sa podľa § 13 ods. 1 môžu predávať do vyčerpania zásob, najneskôr do dátumu spotreby alebo minimálnej trvanlivosti.
 
 ### § 16
 
@@ -58,7 +60,7 @@ Príklad: Výrobca balí v marci 2027 tvaroh do obalov potlačených podľa vyhl
 
 > Táto vyhláška nadobúda účinnosť 1. septembra 2026.
 
-**Účinnosť.** Vyhláška nadobúda účinnosť 1. septembra 2026. Podľa hlavičky bola vydaná 24. augusta 2026, takže medzi vydaním a účinnosťou je len krátke obdobie; prípravu na zmenu označovania preto zmierňujú prechodné ustanovenia § 13. Dňom účinnosti sa zrušuje predchádzajúca vyhláška č. 343/2016 Z. z. (§ 15).
+**Účinnosť.** Vyhláška nadobúda účinnosť 1. septembra 2026. Podľa hlavičky bola vydaná 24. augusta 2026, takže medzi vydaním a účinnosťou je len krátke obdobie. Tento krátky časový priestor na prispôsobenie výroby a označovania zmierňujú prechodné ustanovenia § 13 (výpredaj výrobkov vyrobených a označených do 31. augusta 2026 a ročné obdobie na spotrebovanie starých obalov). Dňom účinnosti sa zároveň zrušuje predchádzajúca vyhláška č. 343/2016 Z. z. (§ 15).
 
 #### Prílohy
 
